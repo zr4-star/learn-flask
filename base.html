@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>{% block title%}My Flask App{%endblock%}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.min.css') }}"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header>
+    {% block head %}{% endblock %}
+    <nav>
+      {% block nav %}{% endblock %}
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    {% block main %}{% endblock %}
+  </main>
+  <footer class="bg-dark text-white py-3 mt-auto">
+    <div class="container text-center">
+      {% block footer %}
+        <p class="mb-0">
+          © 2026 My Flask App
+        </p>
+      {% endblock %}
+    </div>
+  </footer>
+  <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/bootstrap.bundle.min.js') }}">
+  </script>
+  <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/script.js') }}">
+  </script>
+</body>
+</html>

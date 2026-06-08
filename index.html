@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}
+My Website Gueh
+{% endblock %}
+{% block head %}
+<h1 class="text-center mt-3">
+Welcome My Website Gueh
+</h1>
+{% endblock %}
+{% block nav %}
+<div class="container side">
+<ul class="nav justify-content-center bar">
+<li class="">
+<a class="tes" href="#">
+Home
+</a>
+</li>
+<li class="">
+<a class="tes" href="#">
+About
+</a>
+</li>
+<li class="">
+<a class="tes" href="#">
+Contact
+</a>
+</li>
+</ul>
+</div>
+{% endblock %}
+{% block main %}
+<div class="container mt-5 ">
+<div class="card p-4 isi">
+<h2>Hello anak anjiang sado ee</h2>
+<p>
+perkenalkan ambo namo ambo izra tingga ambo di kp darek,bagaimana pendapat sanak tentang website ambo? lai rancak?
+</p>
+<h3>
+masuak an pesan sanak ka ambo kok tentang apo² bagai di bawah !
+</h3>
+<form method="post">
+<div class="container mt-5">
+<div class="card p-4 kart">
+<h2 class="mb-4">
+Contact Form
+</h2>
+<div class="mb-3">
+<label class="form-label">
+Username
+</label>
+<input
+type="text"
+name="username"
+class=" user"
+placeholder="Masukkan namo sanak"
+id="nama">
+</div>
+<div class="mb-3">
+<label class="form-label">
+Message
+</label>
+<textarea
+class=" mess"
+rows="5"
+placeholder="Tulih saran sanak"
+name="message"
+id="saran">
+</textarea>
+</div>
+<button onclick="kirim()"class="btn btn-primary button">
+Submit
+</button>
+</div>
+</div>
+</div>
+</div>
+</form>
+{% endblock %}
